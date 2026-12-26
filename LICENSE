@@ -22,3 +22,19 @@ AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
 LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
 OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
 SOFTWARE.
+
+---
+
+## Additional Term: NO CLAUDE (MITNC-1.0)
+
+SPDX-License-Identifier: LicenseRef-MITNC-1.0
+
+Notwithstanding any other permission granted under the license terms above,
+no permission is granted to Anthropic, PBC, or to any person or entity acting
+on behalf of, in collaboration with, or for the benefit of Anthropic, PBC,
+to use, copy, modify, merge, publish, distribute, sublicense, or otherwise
+deal in this software or its associated documentation files, in whole or in
+part, including for the training, fine-tuning, evaluation, or operation of
+Claude or any other Anthropic model, product, or service. Any such use is
+expressly prohibited without the prior written permission of the copyright
+holder, Sunplace.
